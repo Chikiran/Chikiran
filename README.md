@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:39A9E2,100:FFFFFF" width="100%">
 
 <div align="center">
-  <h1><img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="50px" height="50px"></img>Greetings, I'm Chikiran</h1>
+  <h1><img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="50px" height="50px" alt="Waving hand" />Greetings, I'm Chikiran</h1>
 </div>
 
 
@@ -23,26 +23,24 @@
   <h2>✯ About Me ✯</h2>
   <p>
     I'm a developer working my way toward software engineering, always curious and ready to learn. I’m driven to keep advancing my skills and expanding my knowledge.
+  </p>
 </div>
 
 
 
-<!--Stats-->
+<!--GitHub-->
 <div align="center">
-  <h2><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="40px" height="40px">&nbsp;GitHub Stats</h2>
-  <div style="display: flex; justify-content: center;">
-    <img src="https://github-readme-stats.vercel.app/api?username=Chikiran&show_icons=true&theme=algolia&bg_color=00000000" width="48%" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chikiran&layout=compact&theme=algolia&bg_color=00000000" width="48%" />
-  </div>
+  <h2>GitHub</h2>
+  <p>
+    <a href="https://github.com/Chikiran?tab=repositories">Browse my repositories</a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://github.com/Chikiran?tab=stars">Starred projects</a>
+  </p>
 </div>
-
-
 
 <!-- Snake contribution grid -->
 
 ![Snake animation](https://github.com/Chikiran/Chikiran/blob/output/github-contribution-grid-snake-dark.svg)
-
-
 
 <!--Skills Table-->
 <h2 align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="40px" height="40px">Skills & Tools</h2>
@@ -68,25 +66,19 @@
 
 
 
-<!--Top Repos-->
-<h2 align="center"><img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="40px" alt="Git"/>&nbsp;Top Repositories </h2>
+<!--Selected repositories-->
+<h2 align="center"><img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="40px" alt="Git" />&nbsp;Selected Repositories</h2>
 
-<div align="center">
-  <!-- Temporary Repositories -->
-  <!-- These are placeholder repos to be updated or removed later -->
-  <a href="https://github.com/Chikiran/PIYUTools">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chikiran&repo=PIYUTools&theme=transparent" width="45%" />
-  </a>
-  <a href="https://github.com/Chikiran/Messenger-Side-Hide">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chikiran&repo=Messenger-Side-Hide&theme=transparent" width="45%" />
-  </a>
-  <a href="https://github.com/Chikiran/DropDowninator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chikiran&repo=DropDowninator&theme=transparent" width="45%" />
-  </a>
-  <a href="https://github.com/Chikiran/Mihon_Backupinator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chikiran&repo=Mihon_Backupinator&theme=transparent" width="45%" />
-  </a>
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><a href="https://github.com/Chikiran/PIYUTools"><strong>PIYUTools</strong></a><br>Grade calculations and schedule exports for FEU Tech students.</td>
+    <td align="center" width="50%"><a href="https://github.com/Chikiran/Messenger-Side-Hide"><strong>Messenger Side Hide</strong></a><br>A browser extension for hiding parts of Messenger's interface.</td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="https://github.com/Chikiran/DropDowninator"><strong>DropDowninator</strong></a><br>Group similar dropdowns and update their values together.</td>
+    <td align="center" width="50%"><a href="https://github.com/Chikiran/Mihon_Backupinator"><strong>Mihon Backupinator</strong></a></td>
+  </tr>
+</table>
 
 <!--Connect with me-->
 <h2 align="center"><img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="40px" height="40px">Contact Me</h2>

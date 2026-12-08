@@ -41,7 +41,7 @@
 
 <h3 align="center">Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,rust" alt="TypeScript, JavaScript, Python, Java, Rust" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java" alt="TypeScript, JavaScript, Python, Java" />
 </p>
 
 <h3 align="center">Web &amp; Mobile</h3>

@@ -30,48 +30,39 @@
 
 <!-- Snake contribution grid -->
 
-![Snake animation](https://github.com/Chikiran/Chikiran/blob/output/github-contribution-grid-snake-dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chikiran/Chikiran/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chikiran/Chikiran/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/Chikiran/Chikiran/output/github-contribution-grid-snake.svg" />
+</picture>
 
 <!--Skills and tools-->
 <h2 align="center">Skills &amp; Tools</h2>
-<p align="center">Technologies I use across my projects.</p>
 
-<table align="center">
-  <tr>
-    <th align="left">Languages</th>
-    <td>TypeScript, JavaScript, Python, Java, Rust</td>
-  </tr>
-  <tr>
-    <th align="left">Web &amp; Mobile</th>
-    <td>React, Next.js, React Native, Expo, Node.js, FastAPI</td>
-  </tr>
-  <tr>
-    <th align="left">AI &amp; Automation</th>
-    <td>LLM integration, agent workflows, Ollama, ONNX Runtime</td>
-  </tr>
-  <tr>
-    <th align="left">Data &amp; Backend</th>
-    <td>Supabase, PostgreSQL, SQLite</td>
-  </tr>
-  <tr>
-    <th align="left">Development Tools</th>
-    <td>Git, GitHub Actions, FFmpeg</td>
-  </tr>
-</table>
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,rust" alt="TypeScript, JavaScript, Python, Java, Rust" />
+</p>
 
-<!--Selected repositories-->
-<h2 align="center"><img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="40px" alt="Git" />&nbsp;Selected Repositories</h2>
+<h3 align="center">Web &amp; Mobile</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi" alt="React, Next.js, Node.js, FastAPI" />
+  <br />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&amp;logo=expo&amp;logoColor=white" alt="Expo" />
+</p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%"><a href="https://github.com/Chikiran/PIYUTools"><strong>PIYUTools</strong></a><br>Grade calculations and schedule exports for FEU Tech students.</td>
-    <td align="center" width="50%"><a href="https://github.com/Chikiran/Messenger-Side-Hide"><strong>Messenger Side Hide</strong></a><br>A browser extension for hiding parts of Messenger's interface.</td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="https://github.com/Chikiran/DropDowninator"><strong>DropDowninator</strong></a><br>Group similar dropdowns and update their values together.</td>
-    <td align="center" width="50%"><a href="https://github.com/Chikiran/Mihon_Backupinator"><strong>Mihon Backupinator</strong></a></td>
-  </tr>
-</table>
+<h3 align="center">AI &amp; Automation</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/LLM_Integration-39A9E2?style=for-the-badge" alt="LLM Integration" />
+  <img src="https://img.shields.io/badge/Agent_Workflows-635BFF?style=for-the-badge" alt="Agent Workflows" />
+</p>
+
+<h3 align="center">Data &amp; Backend</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,sqlite" alt="Supabase, PostgreSQL, SQLite" />
+</p>
 
 <!--Connect with me-->
 <h2 align="center"><img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="40px" height="40px">Contact Me</h2>

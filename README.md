@@ -9,7 +9,7 @@
 <!--Typing animation-->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Barlow+Condensed&size=30&duration=2000&pause=500&background=2F35FF00&center=true&width=435&lines=Computer+Science;Software+Engineering;Web+Development;" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Barlow+Condensed&size=30&duration=2500&pause=1000&background=2F35FF00&center=true&vCenter=true&width=650&height=50&lines=Software+Engineering%3BAI+Integration%3BAgentic+Workflows%3BWeb+%26+Mobile+Development" alt="Software Engineering | AI Integration | Agentic Workflows | Web and Mobile Development" />
   </a>
 </div>
 
@@ -28,43 +28,36 @@
 
 
 
-<!--GitHub-->
-<div align="center">
-  <h2>GitHub</h2>
-  <p>
-    <a href="https://github.com/Chikiran?tab=repositories">Browse my repositories</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://github.com/Chikiran?tab=stars">Starred projects</a>
-  </p>
-</div>
-
 <!-- Snake contribution grid -->
 
 ![Snake animation](https://github.com/Chikiran/Chikiran/blob/output/github-contribution-grid-snake-dark.svg)
 
-<!--Skills Table-->
-<h2 align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="40px" height="40px">Skills & Tools</h2>
+<!--Skills and tools-->
+<h2 align="center">Skills &amp; Tools</h2>
+<p align="center">Technologies I use across my projects.</p>
 
 <table align="center">
   <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" /><br>C++</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" height="48" alt="Java" /><br>Java</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" /><br>JavaScript</td>
+    <th align="left">Languages</th>
+    <td>TypeScript, JavaScript, Python, Java, Rust</td>
   </tr>
   <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" /><br>TypeScript</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" /><br>Python</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" /><br>PostgreSQL</td>
+    <th align="left">Web &amp; Mobile</th>
+    <td>React, Next.js, React Native, Expo, Node.js, FastAPI</td>
   </tr>
   <tr>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML" /><br>HTML</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS" /><br>CSS</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React" /><br>React
-</td>
+    <th align="left">AI &amp; Automation</th>
+    <td>LLM integration, agent workflows, Ollama, ONNX Runtime</td>
+  </tr>
+  <tr>
+    <th align="left">Data &amp; Backend</th>
+    <td>Supabase, PostgreSQL, SQLite</td>
+  </tr>
+  <tr>
+    <th align="left">Development Tools</th>
+    <td>Git, GitHub Actions, FFmpeg</td>
   </tr>
 </table>
-
-
 
 <!--Selected repositories-->
 <h2 align="center"><img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="40px" alt="Git" />&nbsp;Selected Repositories</h2>
